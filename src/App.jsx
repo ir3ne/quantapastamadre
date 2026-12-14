@@ -8,10 +8,10 @@ import Main from './containers/Main/Main';
 import { closeInfo } from './common/common.js';
 import BgShape from './components/BgShape/BgShape';
 
-import Loader from './components/Loader/Loader.js';
+import Loader from './components/Loader/Loader';
 import Ingredients from './components/Ingredients/Ingredients';
 
-import Info from './components/Info/Info.js';
+import Info from './components/Info/Info';
 import Steps from './components/Steps/Steps';
 
 import Thanks from './components/Thanks/Thanks';
